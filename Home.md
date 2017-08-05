@@ -39,10 +39,10 @@ Welcome to the PyUNO_Workspace wiki!
     In option **exe** put the location of Libre Office's Python (eg. `/opt/libreoffice5.4/program/python`)
 
  <p align="center">
-    <img src="/images/shelltoolbar.png">
+    <img src="/images/workspace.png">
 </p>   
 
-![Shell toolbar](/images/shelltoolbar.png)
+![Shell toolbar](https://github.com/kelsa-pi/unodit/raw/master/images/workspace.png)
 
   * Activate PyUNO Workspace
 
