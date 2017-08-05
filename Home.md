@@ -30,6 +30,8 @@ Welcome to the PyUNO_Workspace wiki!
 * **Preparation in Pyzo**
 
   * Set shell for PyUno
+    
+   ![Shell toolbar](/images/shelltoolbar.png)
   
     When Pyzo starts, a default shell is created. Type `import uno` in the default shell. 
 
