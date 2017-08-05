@@ -1,4 +1,3 @@
-## Preparation before you start
 
 * **Preparation in Pyzo**
 
