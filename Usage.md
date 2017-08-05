@@ -1,4 +1,3 @@
-## Usage
 
 * **Start LibreOffice from the command line**
 
