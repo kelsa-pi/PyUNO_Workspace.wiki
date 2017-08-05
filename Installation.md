@@ -11,7 +11,7 @@
     
       OS X: [Dash](https://kapeli.com/dash) 
     
-      Windows: [Velocity]()
+      Windows: [Velocity](https://velocity.silverlakesoftware.com/)
     
     * Generate UNO docset for Dash
 
