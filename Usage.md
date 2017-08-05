@@ -51,6 +51,7 @@
 
   Inserted code in the script 
 
-  ` initial_target = document.BasicLibraries`
-
-   `item = initial_target.getByName("Standard")`
+  ``` 
+  initial_target = document.BasicLibraries
+  item = initial_target.getByName("Standard")
+  ```
