@@ -30,9 +30,6 @@ Welcome to the PyUNO_Workspace wiki!
 * **Preparation in Pyzo**
 
   * Set shell for PyUno
-    
-   ![Shell toolbar](https://github.com/kelsa-pi/PyUNO_Workspace/tree/master/images/shelltoolbar.png)
-  
     When Pyzo starts, a default shell is created. Type `import uno` in the default shell. 
 
     If you do not see an error, everything is OK. 
@@ -40,6 +37,10 @@ Welcome to the PyUNO_Workspace wiki!
     If this is not the case you must create a new [shell](http://www.pyzo.org/shellconfig.html).
 
     In option **exe** put the location of Libre Office's Python (eg. `/opt/libreoffice5.4/program/python`)
+
+    
+
+![Shell toolbar](/images/shelltoolbar.png)
 
   * Activate PyUNO Workspace
 
@@ -68,13 +69,18 @@ Welcome to the PyUNO_Workspace wiki!
 * **Open your project in editor**
 
 * **Set breakpoints in the source code**
+   
+
+![Set breakpoints](/images/breakpoints.png)
 
 * **Run source code in the editor** 
-
   Menu `Run -> Run file as script`
 
 * Debugging
   Use the toolbar buttons to move to the next line.
+  
+
+![Debug toolbar](/images/breakpoints.png)
 
   Watch a variable in workspace
 
