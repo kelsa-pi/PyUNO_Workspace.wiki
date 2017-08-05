@@ -30,19 +30,18 @@ Welcome to the PyUNO_Workspace wiki!
 * **Preparation in Pyzo**
 
   * Set shell for PyUno
-    When Pyzo starts, a default shell is created. Type `import uno` in the default shell. 
+    
+    When Pyzo starts, a default shell is created.
+    
+    ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/shelltoolbar.png)
+ 
+    Type `import uno` in the default shell. 
 
     If you do not see an error, everything is OK. 
 
     If this is not the case you must create a new [shell](http://www.pyzo.org/shellconfig.html).
 
     In option **exe** put the location of Libre Office's Python (eg. `/opt/libreoffice5.4/program/python`)
-
- <p align="center">
-    <img src="/images/workspace.png">
-</p>   
-
-![Shell toolbar](https://github.com/kelsa-pi/unodit/raw/master/images/workspace.png)
 
   * Activate PyUNO Workspace
 
@@ -51,6 +50,7 @@ Welcome to the PyUNO_Workspace wiki!
 * **Activate Dash and/or unostarter support (optional)**
 
   * In PyUNO Workspace select checkbox and hit Save button. 
+  
   * Click on `Tools -> Reload tools`.
 
 * **Create your project with unostarter module (optional)**
@@ -70,21 +70,56 @@ Welcome to the PyUNO_Workspace wiki!
 
 * **Open your project in editor**
 
+  ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/editor.png)
+
 * **Set breakpoints in the source code**
    
-
-![Set breakpoints](/images/breakpoints.png)
+  ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/breakpoints.png)
 
 * **Run source code in the editor** 
+  
   Menu `Run -> Run file as script`
 
 * Debugging
-  Use the toolbar buttons to move to the next line.
   
+  Use the toolbar buttons to move to the next line.
+ 
+  ![Debug toolbar](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/debugtoolbar.png)
 
-![Debug toolbar](/images/breakpoints.png)
+  Move to next line or select property or method in workspace
 
-  Watch a variable in workspace
+* Examine property or method 
+
+  With double clik drill futher 
+  
+  ![Drill](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/workspaceobject.png)
+
+  or find more information with right clik
+
+  ![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/contextmenu.png)
+
+* Set argument
+
+  Write argument and double click on object
+  
+  ![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
+
+* Insert code in editor
+  
+  Pres icon to insert code at cursor position
+  
+  ![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/insertcode.png)
+
+  Inserted code in the script 
+
+  ` initial_target = document.BasicLibraries`
+   `item = initial_target.getByName("Standard")`
+
+
+
+
+
+
 
 
 
