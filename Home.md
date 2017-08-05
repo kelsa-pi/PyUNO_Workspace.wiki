@@ -2,11 +2,11 @@ Welcome to the PyUNO_Workspace wiki!
 
 ## Installation
 
-* Install PyUNO Workspace
+* **Install PyUNO Workspace**
 
-  Copy `pyzoPyUNOWorkspace` directory from this repo in `./pyzo/tools`.
+  Copy `pyzoPyUNOWorkspace` directory from this repo to `./pyzo/tools`.
 
-* Install documentation offline browser (optional)
+* **Install documentation offline browser (optional)**
     
     * Install Dash-like offline documentation browser:
     
@@ -20,59 +20,64 @@ Welcome to the PyUNO_Workspace wiki!
 
       Follow this instruction [UNO2Dash](https://github.com/kelsa-pi/UNO2Dash)
       
-* Install unostarter module (optional)
+* **Install unostarter module (optional)**
   
   Download or clone repo [unostarter](https://github.com/kelsa-pi/unostarter)
 
 
 ## Before You Start
 
-* Preparation in Pyzo
+* **Preparation in Pyzo**
 
   * Set shell for PyUno
   
-    When Pyzo starts, a default shell is created. Type `import uno` in default shell. 
+    When Pyzo starts, a default shell is created. Type `import uno` in the default shell. 
 
-    If you do not see an error, evrting is OK. 
+    If you do not see an error, everything is OK. 
 
-    If this is not case you must set new [shell](http://www.pyzo.org/shellconfig.html).
+    If this is not the case you must create a new [shell](http://www.pyzo.org/shellconfig.html).
 
-    In option **exe** type eg. `/opt/libreoffice5.4/program/python`
+    In option **exe** put the location of Libre Office's Python (eg. `/opt/libreoffice5.4/program/python`)
 
   * Activate PyUNO Workspace
 
-    Activate plugin with `Tools - PyUNO Workspace`
+    Activate plugin by going to `Tools -> PyUNO Workspace`
 
-* Activate Dash and/or unostarter support (optional)
+* **Activate Dash and/or unostarter support (optional)**
 
   * In PyUNO Workspace select checkbox and hit Save button. 
-  * In menu `Tools - Reload tools`.
+  * Click on `Tools -> Reload tools`.
 
-* Create your project with unostarter module (optional)
+* **Create your project with unostarter module (optional)**
 
-  * Copy `my_project` in `.../Script/python` directory.
+  * Copy `my_project` to `$LIBREOFFICE_PATH/Script/python` directory, where $LIBREOFFICE_PATH is your Libre Office root directory.
 
 
 ## Usage
 
-1. Start LibreOffice from the command line:
+* **Start LibreOffice from the command line**
 
   `soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" --writer --norestore`
 
   `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" --writer --norestore`
 
-2. Start Dash-like offline documentation browser
+* **Start Dash-like offline documentation browser**
 
-3. Open your project in editor
+* **Open your project in editor**
 
-5. Set breakpoint in your code
+* **Set breakpoints in the source code**
 
-6. Run source code in the editor 
+* **Run source code in the editor** 
 
-Menu `Run - Run file as script`
+  Menu `Run -> Run file as script`
 
-7. Debug
+* Debugging
+  Use the toolbar buttons to move to the next line.
 
-Use toolbar to debag code wi
+  Watch a variable in workspace
 
-Observ your variables in PyUNO Workspace
+
+
+
+
+
