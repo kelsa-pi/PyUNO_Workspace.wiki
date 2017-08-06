@@ -21,7 +21,9 @@
 
 * **Activate Dash and/or unostarter support (optional)**
 
-  * In PyUNO Workspace select checkbox and hit Save button. 
+  * In PyUNO Workspace select checkbox and hit Save button.
+  
+    ![Options](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/options.png) 
   
   * Click on `Tools -> Reload tools`.
 
