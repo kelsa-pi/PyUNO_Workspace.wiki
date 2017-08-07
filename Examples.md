@@ -1,0 +1,3 @@
+# Simple script
+
+# Startup script
