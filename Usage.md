@@ -21,7 +21,7 @@
   
   Menu `Run -> Run file as script`
 
-* Debugging
+* **Debugging**
   
   Move to next line or select property or method in workspace  
 
@@ -31,27 +31,31 @@
 
   More information about debugging with Pyzo you can find [here](https://www.youtube.com/results?search_query=Pzyo+python)
 
-* Examine property or method 
+* **Examine property or method** 
 
-  With double clik on property or method drill futher 
+  In PyUNO_Workspace with double clik on property or method drill down 
   
   ![Drill](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/workspaceobject.png)
 
   or find more information with right clik on property or method
 
-  ![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/contextmenu.png)
+  ![Information](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/contextmenu.png)
 
-* Set argument
+* **Examine variable value in shell**
+  
+  ![Variable](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/variableinshell.png)
+
+* **Set arguments**
 
   Write argument ("Standard") and double click on method (getByName)
   
-  ![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
+  ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
 
-* Insert code in editor
+* **Insert code in editor**
   
   Pres icon ![](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/inserticon.png) to insert code at cursor position
   
-  ![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/insertcode.png)
+  ![Insert code](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/insertcode.png)
 
   Inserted code in the script 
 
@@ -59,5 +63,8 @@
   initial_target = document.BasicLibraries
   item = initial_target.getByName("Standard")
   ```
-![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/example4.png)
+
+**Pyzo IDE in action**
+
+![Pyzo IDE](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/example4.png)
 
