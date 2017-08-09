@@ -59,3 +59,5 @@
   initial_target = document.BasicLibraries
   item = initial_target.getByName("Standard")
   ```
+![Context](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/example4.png)
+
