@@ -17,13 +17,15 @@
    
   ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/breakpoints.png)
 
+  Please note, in order to show property or method in workspace or shell use the debug toolbar buttons to move to the next line.
+
 * **Run source code in the editor** 
   
   Menu `Run -> Run file as script`
 
 * **Debugging**
   
-  Move to next line or select property or method in workspace  
+  Double clik on property or method to drill down or move to next line.   
 
   Use the toolbar buttons to move to the next line.
  
@@ -33,7 +35,7 @@
 
 * **Examine property or method** 
 
-  In PyUNO_Workspace with double clik on property or method drill down 
+  In PyUNO_Workspace double clik on property or method to drill down 
   
   ![Drill](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/workspaceobject.png)
 
