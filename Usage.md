@@ -66,7 +66,3 @@
   item = initial_target.getByName("Standard")
   ```
 
-**Pyzo IDE in action**
-
-![Pyzo IDE](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/example4.png)
-
