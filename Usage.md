@@ -5,20 +5,14 @@
 
   `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext"  --norestore`
 
-* **Start Dash-like offline documentation browser**
+* **Start Dash-like offline documentation browser (optional)**
 
 * **Open your macro file in editor**
 
-   Create your macro file, eg, copy template `simple_macro.py` to `LIBREOFFICE_PATH/4/user/Scripts/python` directory.
+   Create your macro file, or copy template `simple_macro.py` to `LIBREOFFICE_PATH/4/user/Scripts/python` directory.
    
-   Name your context variable `ctx`:
-       
-       try:
-           ctx = remote_ctx                   # use in development
-       except:
-           ctx = uno.getComponentContext()    # use in production
-
-
+   Name your context variable `ctx`(see `simple_macro.py` for example)   
+      
 * **Set breakpoints in the source code**
 
   Left click in the very small column just after the line number's column.
