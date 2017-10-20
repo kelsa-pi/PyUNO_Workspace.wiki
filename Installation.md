@@ -34,7 +34,3 @@
   * In PyUNO Workspace select Dash checkbox and hit Save button.
  
   * Click on `Tools -> Reload tools`.
-
-* **Create your macro file**
-
-  * eg, copy template `simple_macro.py` to `LIBREOFFICE_PATH/4/user/Scripts/python` directory.
