@@ -1,23 +1,21 @@
 
 * **Start LibreOffice from the command line**
 
-  `soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" --writer --norestore`
+  `soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" --norestore`
 
-  `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" --writer --norestore`
+  `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext"  --norestore`
 
 * **Start Dash-like offline documentation browser**
 
-* **Open your project in editor**
+* **Open your macro file in editor**
 
-  ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/editor.png)
+   Create your macro file, eg, copy template `simple_macro.py` to `LIBREOFFICE_PATH/4/user/Scripts/python` directory.
 
 * **Set breakpoints in the source code**
 
   Left click in the very small column just after the line number's column.
    
   ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/breakpoints.png)
-
-  Please note, in order to show property or method in workspace or shell use the debug toolbar buttons to move to the next line.
 
 * **Run source code in the editor** 
   
@@ -27,7 +25,7 @@
   
   Double clik on property or method to drill down or move to next line.   
 
-  Use the toolbar buttons to move to the next line.
+  Use the toolbar buttons to move to the next line. Please note, in order to show property or method in workspace or shell use the debug toolbar buttons to move to the next line.
  
   ![Debug toolbar](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/debugtoolbar.png)
 
@@ -39,9 +37,7 @@
   
   ![Drill](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/workspaceobject.png)
 
-  or find more information with right clik on property or method
-
-  ![Information](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/contextmenu.png)
+  or find more information with right clik on property or method.
 
 * **Examine variable value in shell**
   
@@ -52,6 +48,8 @@
   Write argument ("Standard") and double click on method (getByName)
   
   ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
+  
+  More examples: 0 = object.getByIndex(0), [space] = object.getMethod( )
 
 * **Insert code in editor**
   
