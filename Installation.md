@@ -17,11 +17,13 @@
 
     If you do not see an error, go to section Configure shell. 
 
-    If this is not the case you must create a new [shell](http://www.pyzo.org/shellconfig.html). In option **exe** put the location of Libre Office's Python (eg. `/opt/libreoffice5.4/program/python`).
+    If this is not the case you must create a new [shell](http://www.pyzo.org/shellconfig.html). In option `exe` put the location of Libre Office's Python (eg. `/opt/libreoffice5.4/program/python`).
 
    * Configure shell
+       
+       Set option `File run at startup`
 
-       In option **startupScript** set full path to `unoinspect.py` inside PyUNO workspace directory (eg. `../pyzo/tools/pyzoPyUNOWorkspace/unoinspect.py`)
+       In option `startupScript` set full path to `unoinspect.py` inside PyUNO workspace directory (eg. `../pyzo/tools/pyzoPyUNOWorkspace/unoinspect.py`)
 
   * Activate PyUNO Workspace
 
