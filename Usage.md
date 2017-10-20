@@ -10,6 +10,14 @@
 * **Open your macro file in editor**
 
    Create your macro file, eg, copy template `simple_macro.py` to `LIBREOFFICE_PATH/4/user/Scripts/python` directory.
+   
+   Name your context variable `ctx`:
+       
+       try:
+           ctx = remote_ctx                   # use in development
+       except:
+           ctx = uno.getComponentContext()    # use in production
+
 
 * **Set breakpoints in the source code**
 
