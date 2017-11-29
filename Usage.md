@@ -1,9 +1,9 @@
 
 * **Start LibreOffice from the command line**
 
-  `soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" --norestore`
+  `soffice "--accept=socket,host=localhost,port=2002,tcpNoDelay=1;urp;StarOffice.ComponentContext" --norestore`
 
-  `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002;urp;StarOffice.ComponentContext"  --norestore`
+  `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002,tcpNoDelay=1;urp;StarOffice.ComponentContext"  --norestore`
 
 * **Start Dash-like offline documentation browser (optional)**
 
