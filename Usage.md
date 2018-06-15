@@ -5,8 +5,6 @@
 
   `/opt/libreofficedev5.4/program/soffice "--accept=socket,host=localhost,port=2002,tcpNoDelay=1;urp;StarOffice.ComponentContext"  --norestore`
 
-* **Start Dash-like offline documentation browser (optional)**
-
 * **Open your macro file in editor**
 
    Create your macro file, or copy template `simple_macro.py` to `LIBREOFFICE_PATH/4/user/Scripts/python` directory.
