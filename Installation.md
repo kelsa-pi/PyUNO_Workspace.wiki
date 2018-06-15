@@ -2,12 +2,6 @@
 * **Install PyUNO Workspace**
 
   Copy `pyzoPyUNOWorkspace` directory from this repo to `INSTALL_PATH/pyzo/tools` directory.
-
-* **Install documentation offline browser (optional)**
-    
-    * Install Dash-like offline documentation browser: Linux: [Zeal](https://zealdocs.org/), OS X: [Dash](https://kapeli.com/dash), Windows: [Velocity](https://velocity.silverlakesoftware.com/).
-    
-    * Generate UNO docset for Dash, follow this [instruction](https://github.com/kelsa-pi/UNO2Dash)
       
 * **Before you get started**
 
@@ -28,9 +22,3 @@
   * Activate PyUNO Workspace
 
     Activate plugin by going to `Tools -> PyUNO Workspace`
-
-* **Activate Dash support (optional)**
-
-  * In PyUNO Workspace select Dash checkbox and hit Save button.
- 
-  * Click on `Tools -> Reload tools`.
