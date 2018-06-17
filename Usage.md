@@ -35,23 +35,29 @@
 
 * **Examine property or method** 
 
-  In PyUNO_Workspace double clik on property or method to drill down 
+  In PyUNO_Workspace:
+
+    * one clik on property or method to show API reference 
+    * double clik on property or method to drill down or
+    * find more information with right clik on property or method. 
   
   ![Drill](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/workspaceobject.png)
 
-  or find more information with right clik on property or method.
 
 * **Examine variable value in shell**
   
   ![Variable](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/variableinshell.png)
 
 * **Set arguments**
+    * Select a Index or Name from dropdown box
+      
+      ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
 
-  Write argument ("Standard") and double click on method (getByName)
+    * Write argument in text box (e.g. "Standard") and double click on appropriate method (getByName)
   
-  ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
+      ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument1.png)
   
-  More examples: 0 = object.getByIndex(0), [space] = object.getMethod( )
+      More examples: 0 = object.getByIndex(0), [space] = object.getMethod( )
 
 * **Insert code in editor**
   
