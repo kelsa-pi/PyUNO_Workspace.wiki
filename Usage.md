@@ -53,11 +53,14 @@
       
       ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
 
-    * Write argument in text box (e.g. "Standard") and double click on appropriate method (getByName)
+    * Write argument in Arguments text box and double click on appropriate method.
   
+      Examples:
+      "Standard" = object.getByName("Standard")
+      0 = object.getByIndex(0)
+      [space] = object.getMethod( )
+      
       ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument1.png)
-  
-      More examples: 0 = object.getByIndex(0), [space] = object.getMethod( )
 
 * **Insert code in editor**
   
