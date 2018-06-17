@@ -18,7 +18,7 @@
   ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/breakpoints.png)
   
   Please note, in order to show property or method in workspace or shell use the debug toolbar buttons to move
-  to the next line.
+  to the next line/breakpoint.
   ![Debug toolbar](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/debugtoolbar.png)
 
 * **Run source code in the editor** 
@@ -29,7 +29,7 @@
   
   Double clik on property or method in workspace to drill down.   
 
-  Use the debug toolbar buttons to move in the editor to the next line.
+  Use the debug toolbar buttons to move in the editor to the next line/breakpoint.
  
   More information about debugging with Pyzo you can find [here](https://www.youtube.com/results?search_query=Pzyo+python)
 
