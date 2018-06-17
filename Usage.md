@@ -49,7 +49,7 @@
   ![Variable](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/variableinshell.png)
 
 * **Set arguments**
-    * Select a Index or Name from dropdown box
+    * Select Index or Name from dropdown box
       
       ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
 
