@@ -27,10 +27,10 @@
 
 * **Debugging**
   
-  Double clik on property or method in workspace to drill down.   
-
   Use the debug toolbar buttons to move in the editor to the next line/breakpoint.
- 
+  
+  Double clik on property or method in workspace to drill down. 
+  
   More information about debugging with Pyzo you can find [here](https://www.youtube.com/results?search_query=Pzyo+python)
 
 * **Examine property or method** 
