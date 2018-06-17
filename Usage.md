@@ -16,6 +16,9 @@
   Left click in the very small column just after the line number's column.
    
   ![Set breakpoints](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/breakpoints.png)
+  
+  Please note, in order to show property or method in workspace or shell use the debug toolbar buttons to move
+  to the next line.
 
 * **Run source code in the editor** 
   
@@ -23,9 +26,9 @@
 
 * **Debugging**
   
-  Double clik on property or method to drill down or move to next line.   
+  Double clik on property or method in workspace to drill down.   
 
-  Use the toolbar buttons to move to the next line. Please note, in order to show property or method in workspace or shell use the debug toolbar buttons to move to the next line.
+  Use the toolbar buttons to move in the editor to the next line.
  
   ![Debug toolbar](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/debugtoolbar.png)
 
