@@ -49,18 +49,19 @@
   ![Variable](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/variableinshell.png)
 
 * **Set arguments**
-    * Select Index or Name from dropdown box
-      
-      ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
-
+    
     * Write argument in Arguments text box and double click on appropriate method.
   
       Examples:
-      "Standard" = object.getByName("Standard")
-      0 = object.getByIndex(0)
-      [space] = object.getMethod( )
+        * "Standard" = object.getByName("Standard")
+        * 0 = object.getByIndex(0)
+        * [space] = object.getMethod( )
       
       ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument1.png)
+
+    * Select Index or Name from dropdown box
+      
+      ![Argument](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/argument.png)
 
 * **Insert code in editor**
   
