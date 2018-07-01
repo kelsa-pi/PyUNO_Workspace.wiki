@@ -1,7 +1,7 @@
 
 * **Install PyUNO Workspace**
 
-  Copy `pyzoPyUNOWorkspace` directory from this repo to `INSTALL_PATH/pyzo/tools` directory.
+  Copy `pyzoPyUNOWorkspace` directory from this repo to `$PYZO_INSTALL_PATH/pyzo/tools` or `$USER/.pyzo/tools`directory.
       
 * **Before you get started**
 
