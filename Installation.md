@@ -17,7 +17,7 @@
        
        Set option `File run at startup`
 
-       In option `startupScript` set full path to `unoinspect.py` inside PyUNO workspace directory (eg. `../pyzo/tools/pyzoPyUNOWorkspace/unoinspect.py`)
+       In option `startupScript` set full path to `unoinspect.py` inside PyUNO workspace directory (eg. `$USER/.pyzo/tools/pyzoPyUNOWorkspace/unoinspect.py`)
 
   * Activate PyUNO Workspace
 
