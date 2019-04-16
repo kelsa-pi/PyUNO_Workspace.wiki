@@ -19,6 +19,10 @@
 
        In option `startupScript` set full path to `unoinspect.py` inside PyUNO workspace directory (eg. `$USER/.pyzo/tools/pyzoPyUNOWorkspace/unoinspect.py`)
 
+       
+      ![Shell Configurations](https://github.com/kelsa-pi/PyUNO_Workspace/blob/master/images/configurations.png)
+       
+
   * Activate PyUNO Workspace
 
     Activate plugin by going to `Tools -> PyUNO Workspace`
